@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafalio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+            <li class=""><a href="home.html">Home</a></li>
+            <li><a href="works.html">Works</a></li>
+            <li><a href="blog.html" id="blog-link">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <!-- <li><a href="#"></a></li> -->
+            <!-- <li><a href="#">pricing</a></li> -->
+            <!-- <li><a href="#">Spicail</a></li> -->
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <ul>
+            <img src="logo.png" alt="" srcset="" width="60px">
+            <li class="hideonemobile"><a href="home.html"> Home</a></li>
+            <li class="hideonemobile"><a href="works.html">Works</a></li>
+            <li class="hideonemobile"><a href="blog.html">Blog</a></li>
+            <li class="hideonemobile"><a href="about.html">About</a></li>
+            <!-- <li class="hideonemobile"><a href="#"></a></li> -->
+            <!-- <li class="hideonemobile"><a href="#">pricing</a></li> -->
+            <!-- <li class="hideonemobile"><a href="#">Spicial</a></li> -->
+            <li class="hideonemobile"><a href="contact.html">Contact</a></li>
+            <li  onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars" ></i></a></li>
+
+        </ul>
+    </nav>
+
+    <div class="about-section">
+        <h2>About</h2>
+        <div class="under-development-pro">
+          <div class="icon">
+            <i class="fa-solid fa-tools"></i>
+          </div>
+          <h3>Coming Soon</h3>
+          <p>We are currently building this section. Stay tuned for exciting updates!</p>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+<script src="home.js"></script>     
+
+</body>
+
+</html>

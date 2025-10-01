@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafalio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+            <li class=""><a href="home.html">Home</a></li>
+            <li><a href="works.html">Works</a></li>
+            <li><a href="blog.html" id="blog-link">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <!-- <li><a href="#"></a></li> -->
+            <!-- <li><a href="#">pricing</a></li> -->
+            <!-- <li><a href="#">Spicail</a></li> -->
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <ul>
+            <img src="logo.png" alt="" srcset="" width="60px">
+            <li class="hideonemobile"><a href="home.html"> Home</a></li>
+            <li class="hideonemobile"><a href="works.html">Works</a></li>
+            <li class="hideonemobile"><a href="blog.html">Blog</a></li>
+            <li class="hideonemobile"><a href="about.html">About</a></li>
+            <!-- <li class="hideonemobile"><a href="#"></a></li> -->
+            <!-- <li class="hideonemobile"><a href="#">pricing</a></li> -->
+            <!-- <li class="hideonemobile"><a href="#">Spicial</a></li> -->
+            <li class="hideonemobile"><a href="contact.html">Contact</a></li>
+            <li  onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars" ></i></a></li>
+
+        </ul>
+    </nav>
+
+ 
+  <section class="contact-section">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Name" class="contact-input" required>
+        <input type="email" placeholder="Email" class="contact-input" required>
+        <input type="text" placeholder="Subject" class="contact-input" required>
+        <textarea placeholder="Your Message" class="contact-input" rows="5" required></textarea>
+        <button type="submit" class="contact-btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><i class="fa-solid fa-envelope"></i> abdinasirabuukarmohamed38@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> 617409489</p>
+        <p>
+            <a href="https://www.facebook.com/share/17Xu7iFwWL/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/abdinasir-abukar-moh-ed-384240302?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="https://www.instagram.com/nasir______abuukar?igsh=aDBuNjlxMmMxZ3Jr" target="_blank">
+                <i class="fa-brands fa-square-instagram"></i>
+              </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="floating-particles"></div>
+  </section>
+
+  <script src="home.js"></script>
+</body>
+</html>
